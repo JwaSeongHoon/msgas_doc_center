@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+/* MS가스 디자인 시스템: Primary #05507D, Secondary #00A5E5, Accent #E1A817, Critical #E4002B, Neutral #BDBDBA */
+@theme {
+  --color-primary-50: #eaf2f7;
+  --color-primary-100: #cfe0eb;
+  --color-primary-200: #9fc1d7;
+  --color-primary-500: #1a6a96;
+  --color-primary-600: #05507d;
+  --color-primary-700: #043f63;
+  --color-primary-800: #032f4a;
+  --color-secondary-50: #e6f6fd;
+  --color-secondary-100: #c4ebfa;
+  --color-secondary-500: #00a5e5;
+  --color-secondary-600: #008cc4;
+  --color-accent-50: #fdf6e3;
+  --color-accent-100: #f9e7b5;
+  --color-accent-500: #e1a817;
+  --color-accent-700: #8a6408;
+  --color-critical-50: #fde8eb;
+  --color-critical-100: #f9c4cc;
+  --color-critical-500: #e4002b;
+  --color-critical-700: #a3001f;
+  --color-success-50: #e8f6ee;
+  --color-success-600: #1e7b45;
+  --color-ink: #1f2a33;
+  --color-muted: #5f6b76;
+  --color-line: #dde3e8;
+  --color-canvas: #f3f5f8;
+  --font-sans: Pretendard, "Noto Sans KR", "Malgun Gothic", "Apple SD Gothic Neo", system-ui, sans-serif;
+}
+
+html,
+body {
+  height: 100%;
+}
+body {
+  background: var(--color-canvas);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  word-break: keep-all;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-secondary-500);
+  outline-offset: 2px;
+}
+
+.mark-hit {
+  background: #fff1b8;
+  color: inherit;
+  border-radius: 2px;
+  padding: 0 1px;
+  font-weight: 600;
+}
+
+@keyframes indeterminate {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(300%);
+  }
+}
+.animate-indeterminate {
+  animation: indeterminate 1.2s ease-in-out infinite;
+}
